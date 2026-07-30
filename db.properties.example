@@ -1,0 +1,5 @@
+# คัดลอกไฟล์นี้เป็น db.properties แล้วใส่ค่าจริงของเครื่องตัวเอง
+# ไฟล์ db.properties จะไม่ถูก push ขึ้น GitHub (อยู่ใน .gitignore)
+db.url=jdbc:mysql://localhost:3306/Projec_Game?characterEncoding=UTF-8
+db.user=root
+db.password=YOUR_PASSWORD_HERE
